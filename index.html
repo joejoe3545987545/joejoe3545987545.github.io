@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>林贤九 · 个人主页</title>
+<meta name="description" content="林贤九的个人主页：关于、作品与联系方式。">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip-link" href="#main">跳到正文</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top">林贤九</a>
+    <nav class="nav" aria-label="主导航">
+      <a href="#about">关于</a>
+      <a href="#work">作品</a>
+      <a href="#contact">联系</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero wrap" id="top">
+    <p class="eyebrow">个人主页</p>
+    <h1>你好，我是林贤九。</h1>
+    <p class="lead">
+      平时把想法做成能天天用的桌面软件和小游戏：一个英语笔记应用、一个五子棋卡牌游戏，还有一些还在长出来的东西。
+    </p>
+    <p class="hero-actions">
+      <a class="btn" href="#work">看我的作品</a>
+      <a class="link-quiet" href="#contact">怎么联系我</a>
+    </p>
+  </section>
+
+  <section class="section wrap" id="about">
+    <h2>关于</h2>
+    <div class="prose">
+      <p>我在杭州电子科技大学读书，课余时间主要写两类东西：Electron + Vue 的桌面应用，和 C++ + SFML 的小游戏。做之前习惯先把文档写出来——需求、架构、设计规范都放进仓库，做完再回头补开发日志。</p>
+      <p>更在意「能不能真的用起来」：自动保存、快捷键、窗口圆角这类小地方，往往比功能本身更决定我会不会每天打开它。界面偏爱偏粉的暖色调，觉得工具也可以好看一点。</p>
+    </div>
+    <ul class="chips" aria-label="关键词">
+      <li>在做：英语笔记应用</li>
+      <li>在学：C++ 图形与游戏</li>
+      <li>习惯：先写文档再写代码</li>
+    </ul>
+  </section>
+
+  <section class="section wrap" id="work">
+    <h2>作品</h2>
+    <p class="section-note">三件东西，从四月做到现在，一件比一件做得久。</p>
+    <div class="grid">
+
+      <article class="card card--feature">
+        <a class="thumb" href="https://github.com/joejoe3545987545/NotePlus">
+          <img src="assets/noteplus-main.png" width="1200" height="818" alt="NotePlus 主窗口：笔记卡片列表，每张卡片带知识点与场景标签" loading="lazy">
+        </a>
+        <div class="card-body">
+          <p class="card-meta">2026.07 · Electron · Vue 3 · TypeScript</p>
+          <h3>NotePlus · 英语学习笔记桌面应用</h3>
+          <p>写完自动保存，数据只存本地。核心是一套多级标签：同层标签天然互斥，根标签之间还能手动绑定互斥规则；所有笔记最后可以摊成一张「知识点 × 场景」的二维表，横向看语法，纵向看考试还是日常。</p>
+          <p class="card-links">
+            <a href="https://github.com/joejoe3545987545/NotePlus">GitHub 仓库</a>
+          </p>
+        </div>
+      </article>
+
+      <article class="card">
+        <a class="thumb" href="https://github.com/joejoe3545987545/ChessBoardGame">
+          <img src="assets/chess-menu.png" width="1200" height="675" alt="ChessBoardGame 主菜单：棋王回战，可选本地双人对战或人机对战" loading="lazy">
+        </a>
+        <p class="card-meta">2026.06 · C++17 · SFML 3</p>
+        <h3>ChessBoardGame · 五子棋 + 卡牌策略</h3>
+        <p>在 15×15 棋盘上叠一层卡牌玩法：行动点、8 张技能卡、三级 AI。棋子被吃掉时会炸成 144 片碎片。课程设计作品，游戏引擎部分约 5400 行。</p>
+        <p class="card-links">
+          <a href="https://github.com/joejoe3545987545/ChessBoardGame">GitHub 仓库</a>
+        </p>
+      </article>
+
+      <article class="card">
+        <div class="thumb thumb--art" aria-hidden="true">
+          <svg class="art-svg" viewBox="0 0 240 135">
+            <path d="M28 100 H64 V64 H100 V100 H136 V52 H176" fill="none" stroke="currentColor" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" opacity="0.3"></path>
+            <circle cx="196" cy="42" r="7" fill="currentColor" opacity="0.45"></circle>
+          </svg>
+        </div>
+        <p class="card-meta">2026.04 · C++ · SFML</p>
+        <h3>HDU-Snake-Game · 第一个游戏</h3>
+        <p>贪吃蛇，第一个从零写完还能跑起来的项目。把存档、渲染、输入拆成三块之后，第一次体会到「结构清楚」比「能跑」难，也更重要。</p>
+        <p class="card-links">
+          <a href="https://github.com/joejoe3545987545/HDU-Snake-Game">GitHub 仓库</a>
+        </p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="section wrap" id="contact">
+    <h2>联系</h2>
+    <p>想聊点什么，直接找我。</p>
+    <ul class="contact-list">
+      <li><span class="label">GitHub</span><a href="https://github.com/joejoe3545987545">github.com/joejoe3545987545</a></li>
+      <li><span class="label">邮箱</span><a href="mailto:3545987545joe@gmail.com">3545987545joe@gmail.com</a></li>
+    </ul>
+  </section>
+
+</main>
+
+<footer class="site-footer wrap">
+  <p>© 2026 林贤九 · 手写 HTML 与 CSS，无框架、无构建。</p>
+</footer>
+
+</body>
+</html>
