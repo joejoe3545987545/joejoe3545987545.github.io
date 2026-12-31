@@ -236,6 +236,7 @@ h2::before {
 .card-links { display: flex; flex-wrap: wrap; gap: .5rem 1rem; margin-bottom: 0; font-size: .9rem; }
 .card-links a { text-decoration: none; }
 .card-links a:hover { text-decoration: underline; }
+.card-soon { font-size: .9rem; color: var(--fg-muted); }
 
 /* 主推作品：整行宽，左图右文 */
 .card--feature { grid-column: 1 / -1; }
